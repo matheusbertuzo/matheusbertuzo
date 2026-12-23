@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou o Matheus 👋
 
-<!--
-**MatheusWillian-dev/MatheusWillian-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em **Java e back-end**.
+Busco estágio ou vaga de desenvolvedor júnior.
 
-Here are some ideas to get you started:
+## O que estou fazendo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Estudando Java, com Spring Boot como próximo passo
+- Resolvendo exercícios de lógica de programação
+- Desenvolvendo sites como freelancer
+
+## Projetos
+
+- [frutidelis](https://github.com/MatheusWillian-dev/frutidelis): site para uma loja de Andradina (SP), em TypeScript
+- [programming-questions](https://github.com/MatheusWillian-dev/programming-questions): minhas soluções de exercícios de programação
+
+## Próximo projeto
+
+Um sistema de prevenção de perdas em Java e Spring Boot, inspirado na minha experiência em supermercado.
+
+## Tecnologias
+
+Java · TypeScript · Git · GitHub

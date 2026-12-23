@@ -1,23 +1,20 @@
-# Olá, eu sou o Matheus 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cabecalho-dark.svg">
+  <img src="./assets/cabecalho-light.svg" width="100%" alt="Matheus Bertuzo: Java e back-end. Busca estágio ou vaga júnior.">
+</picture>
 
-Estudante de Análise e Desenvolvimento de Sistemas, com foco em **Java e back-end**.
-Busco estágio ou vaga de desenvolvedor júnior.
+Estudante de Análise e Desenvolvimento de Sistemas. Estudo Java, com Spring Boot como próximo passo, e desenvolvo sites como freelancer.
 
-## O que estou fazendo
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="Tecnologias: Java, TypeScript, Git e GitHub">
+</picture>
 
-- Estudando Java, com Spring Boot como próximo passo
-- Resolvendo exercícios de lógica de programação
-- Desenvolvendo sites como freelancer
+<a href="https://github.com/matheusbertuzo/frutidelis">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-frutidelis-dark.svg">
+    <img src="./assets/projeto-frutidelis-light.svg" width="100%" alt="Projeto frutidelis: site feito para uma loja de Andradina (SP), com TypeScript, React e Tailwind CSS">
+  </picture>
+</a>
 
-## Projetos
-
-- [frutidelis](https://github.com/matheusbertuzo/frutidelis): site para uma loja de Andradina (SP), em TypeScript
-- [programming-questions](https://github.com/matheusbertuzo/programming-questions): minhas soluções de exercícios de programação
-
-## Próximo projeto
-
-Um sistema de prevenção de perdas em Java e Spring Boot, inspirado na minha experiência em supermercado.
-
-## Tecnologias
-
-Java · TypeScript · Git · GitHub
+**Próximo projeto:** um sistema de prevenção de perdas em Java e Spring Boot, inspirado na minha experiência em supermercado.

@@ -1,0 +1,24 @@
+{
+  "nome": "Matheus Bertuzo",
+  "foco": "Java e back-end",
+  "busca": "Estágio ou vaga júnior",
+  "stack": [
+    "Java",
+    "TypeScript",
+    "Git",
+    "GitHub"
+  ],
+  "projetos": [
+    {
+      "id": "frutidelis",
+      "titulo": "frutidelis",
+      "descricao": "Site feito para uma loja de Andradina (SP)",
+      "tags": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS"
+      ]
+    }
+  ],
+  "contatos": []
+}

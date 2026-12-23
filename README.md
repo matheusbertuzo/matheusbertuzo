@@ -11,8 +11,8 @@ Busco estágio ou vaga de desenvolvedor júnior.
 
 ## Projetos
 
-- [frutidelis](https://github.com/MatheusWillian-dev/frutidelis): site para uma loja de Andradina (SP), em TypeScript
-- [programming-questions](https://github.com/MatheusWillian-dev/programming-questions): minhas soluções de exercícios de programação
+- [frutidelis](https://github.com/matheusbertuzo/frutidelis): site para uma loja de Andradina (SP), em TypeScript
+- [programming-questions](https://github.com/matheusbertuzo/programming-questions): minhas soluções de exercícios de programação
 
 ## Próximo projeto
 
